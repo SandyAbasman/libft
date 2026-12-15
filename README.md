@@ -24,14 +24,7 @@ The only standard headers used are `<unistd.h>` and `<stdlib.h>`, both included 
 | `make fclean` | Run `clean`, then delete `libft.a`. |
 | `make re` | Run `fclean`, then `all`. |
 
-`make bonus` archives only the list objects. It leaves any existing `libft.a` in place and adds to it, so run `make` first when both groups should be in the same archive. On a clean tree, `make bonus` alone creates `libft.a` containing the nine list objects. That target completes with GCC 13.3.0.
-
-`make` does not finish with GCC 13.3.0. `-Wextra` emits `-Wtype-limits` in two files, and `-Werror` turns each warning into an error:
-
-- `ft_memmove.c`: `i >= 0` is always true because `i` is a `size_t`. This is the error `make` stops on.
-- `ft_itoa.c`: `n < -2147483648` is always false because `n` is an `int`.
-
-The other 41 sources compile with the same flags.
+`make bonus` archives only the list objects. It leaves any existing `libft.a` in place and adds to it, so run `make` first when both groups should be in the same archive. On a clean tree, `make bonus` alone creates `libft.a` containing the nine list objects.
 
 ## Use
 
