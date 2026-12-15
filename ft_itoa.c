@@ -54,8 +54,6 @@ char	*ft_itoa(int n)
 
 	if (n == -2147483648)
 		return (ft_strdup ("-2147483648"));
-	if (n > 2147483647 || n < -2147483648)
-		return (NULL);
 	i = 0;
 	len = n_len(n);
 	len2 = len;
